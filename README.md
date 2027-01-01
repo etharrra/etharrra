@@ -1,55 +1,77 @@
-# Hi there! 👋 I'm **Thar Htoo**
+# Hey, I'm Thar Htoo! 👋
 
-💡 **Web Engineer | Backend Magician |  Cloud Conqueror 🌩️**
+**Sr. Software Engineer based in Bangkok 🇹🇭**
 
-Welcome to my GitHub profile! I'm a results-driven developer with 4+ years of experience in crafting dynamic, scalable, and efficient web applications. I specialize in **PHP**, **JavaScript**, **Node.js**, and **Go** and I love working with databases like **MySQL**, **Redis**, and **MongoDB**. My expertise includes frameworks such as **Laravel**, **Gin**, **Yii**, and **Express.js**, helping businesses scale and enhance their user experience 🚀.
+I’ve spent the last 6+ years building web apps, APIs, and the background jobs that keep them running. Laravel is where I’m most at home. I reach for Python when there’s an AI workflow to build and TypeScript when I want to take a feature all the way to the UI.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=etharrra&layout=compact&theme=onedark)
+These days, I’m at [High Ground](https://highground.life/), working on everything from real-time streaming APIs to AI-assisted quotes. I like building things that make someone’s workday a little easier, whether that’s helping an estimator trace a price back to its source or showing live progress while a million rows go through an import.
 
----
+[🌐 Portfolio](https://tharhtoo.netlify.app/) · [💼 LinkedIn](https://www.linkedin.com/in/etharrra/) · [✉️ Email](mailto:tharhtoo.developer@gmail.com)
 
-### 🛠 **Tech Stack:**
+## 🚀 A few things I’ve built
 
--   💻 **Languages:** PHP, JavaScript, SQL, Go
--   🖥️ **Frameworks:** Laravel, Symfony, Yii, PrestaShop, Node.js, Express.js, React.js, Vue.js, Gin
--   🗄️ **Databases:** MySQL, MongoDB, Redis, PostgreSQL, SQLite
--   🛠️ **APIs:** REST, GraphQL
--   ☁️ **Cloud Computing:** AWS (Secure Deployments, IAM, S3, Lambda, WAF)
--   🧩 **Other:** Web scraping, Automation, Shell scripting, Git
+### 📐 [Signature Fitout](https://tharhtoo.netlify.app/project-details/signature-fitout-ai-quotation-platform) — From project documents to draft quotes
 
----
+I helped improve the Python/FastAPI workflow that reads fitout documents and drafts quotations. I also built the Laravel Livewire workspace where estimators can check the source evidence, correct line items, and approve a quote.
 
-### 🚀 **Key Projects:**
+`Laravel` `Livewire` `Python` `FastAPI` `PostgreSQL`
 
--   **🛒 MySkinRecipes E-commerce Platform:**
-    Developed custom modules for seamless payment, tax, and shipping functionalities, enhancing the user experience on an **e-commerce platform**.
-    [Learn more](https://www.myskinrecipes.com/shop/en/) 🛍️
+### 📡 [Meditech Streaming](https://tharhtoo.netlify.app/project-details/streaming-service-backend) — Who’s connected right now?
 
--   **📊 CSV Upload Project (1M+ Records):**
-    Built a high-performance **Laravel** app to handle massive CSV uploads (1M+ records) with real-time progress using **WebSocket**.
-    [Learn more](https://github.com/etharrra/csv-upload) 🕸️
+I built Laravel APIs for device registration, streaming sessions, and live connection tracking. Server-Sent Events kept the UI up to date, and Stripe handled subscriptions and usage-based billing.
 
--   **🎮 Japan Prefecture Game:**
-    Created an engaging game for a travel fair, using **JavaScript** and **Laravel** for interactive features.
-    [Learn more](https://japanbyjapan.com/food/campaign/) 💫
+[High Ground case study ↗](https://highground.life/portfolio/6)
 
----
+`Laravel` `MySQL` `Redis` `SSE` `Stripe`
 
-![Laptop Coding GIF](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
+### 📊 [CSV Ingestion](https://tharhtoo.netlify.app/project-details/scalable-csv-ingestion-and-processing-platform) — When your CSV has a million rows
 
-### 🌟 **What I'm Working On:**
+I built a Laravel import pipeline that can handle files with **1M+ records**. Files upload straight to S3, background workers handle the import, and the UI shows live progress as rows are processed.
 
--   Currently working as a **Backend Developer** at **Pixels Magic Asia** 🌏, building cutting-edge content management systems using **Laravel** and **Strapi**, and optimizing cloud deployments on **AWS** ☁️.
+[CSV upload demo repo ↗](https://github.com/etharrra/csv-upload)
 
-### 🤝 **Connect with Me!**
+`Laravel` `AWS S3` `SQS` `WebSockets`
 
--   🌍 **Website:** [tharhtoo.netlify.app](https://tharhtoo.netlify.app) — Check out my portfolio!
--   💼 **LinkedIn:** [linkedin.com/in/etharrra](https://linkedin.com/in/etharrra) — Let’s grow our network!
--   🐙 **GitHub:** [github.com/etharrra](https://github.com/etharrra) — See my code in action.
--   ✉️ **Email:** iterdare.2977@gmail.com — Let’s chat!
+### 🛒 [MySkinRecipes](https://tharhtoo.netlify.app/project-details/myskinrecipes-migration) — The moving parts behind checkout
 
-Always excited to meet fellow developers, tech enthusiasts, and collaborators! 💬
+I built custom PrestaShop modules for payments, tax calculations, and shipping. It was a good reminder of how much happens between clicking **Buy** and getting an order out the door.
 
----
+[Visit the shop ↗](https://myskinrecipes.com/shop/en/)
 
-**Thanks for visiting!** Let's collaborate and build something awesome together! 🎉
+`PHP` `PrestaShop` `MySQL`
+
+## 🧪 Side projects
+
+- 🛍️ **[Zay Kuu](https://github.com/etharrra/zay-kuu-app)** — I’m building an offline-first point-of-sale app for small shops and home businesses in Myanmar. Sellers can scan barcodes, record sales, and update stock even when the internet drops. Built with React Native, Expo, SQLite, and Laravel.
+- 💌 **[Our wedding invitation](https://tharhtoo.netlify.app/project-details/th-ynd-wedding-invitation)** — I designed and built a little website for our wedding, from picking the colors and type to putting the photos and invitation together. [See it live](https://tharandyuforever.netlify.app/) · [View the code](https://github.com/etharrra/th-ynd-wedding)
+- 📊 **[LeetCode Stats Viewer](https://github.com/etharrra/leetcode-stats)** — Turn your LeetCode progress into a shareable card.
+
+
+## 🛠️ What I reach for
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-7C3AED?style=flat-square&logo=livewire&logoColor=white)
+
+**Data & delivery**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A41E11?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-086DD7?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1864D3?style=flat-square&logo=githubactions&logoColor=white)
+
+Thanks for stopping by! If you’re working on something interesting or just want to talk shop, [say hi](mailto:tharhtoo.developer@gmail.com). 👋
